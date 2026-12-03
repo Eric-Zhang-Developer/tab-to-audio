@@ -1,0 +1,270 @@
+[
+  {
+    "id": "f1",
+    "type": "staff_lines",
+    "attrs": {
+      "count": 5,
+      "ys": [
+        40,
+        64,
+        88,
+        112,
+        136
+      ],
+      "x0": 40,
+      "x1": 488,
+      "gap": 24
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f2",
+    "type": "vline",
+    "attrs": {
+      "x": 40,
+      "y0": 40,
+      "y1": 136
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f3",
+    "type": "vline",
+    "attrs": {
+      "x": 264,
+      "y0": 40,
+      "y1": 136
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f4",
+    "type": "vline",
+    "attrs": {
+      "x": 488,
+      "y0": 40,
+      "y1": 136
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f5",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "0",
+      "string": 5,
+      "x": 68.5,
+      "y": 136.0,
+      "box": [
+        63,
+        128,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "0",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f6",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "2",
+      "string": 5,
+      "x": 124.5,
+      "y": 136.0,
+      "box": [
+        120,
+        128,
+        9,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "2",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f7",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "0",
+      "string": 4,
+      "x": 180.5,
+      "y": 112.0,
+      "box": [
+        175,
+        104,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "0",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f8",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "2",
+      "string": 4,
+      "x": 236.5,
+      "y": 112.0,
+      "box": [
+        232,
+        104,
+        9,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "2",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f9",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "0",
+      "string": 3,
+      "x": 292.5,
+      "y": 88.0,
+      "box": [
+        287,
+        80,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "0",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f10",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "3",
+      "string": 5,
+      "x": 348.5,
+      "y": 136.0,
+      "box": [
+        343,
+        128,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "3",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f11",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "1",
+      "string": 2,
+      "x": 404.5,
+      "y": 64.0,
+      "box": [
+        400,
+        56,
+        9,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "1",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f12",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "0",
+      "string": 1,
+      "x": 460.5,
+      "y": 40.0,
+      "box": [
+        455,
+        32,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "0",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  }
+]

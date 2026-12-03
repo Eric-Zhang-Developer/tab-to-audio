@@ -1,0 +1,13 @@
+{
+  "name": "hammer_pull",
+  "lines": 6,
+  "items": [
+    {"type": "notes", "slots": 1, "notes": [{"string": 3, "fret": 5}], "link": "h"},
+    {"type": "notes", "slots": 1, "notes": [{"string": 3, "fret": 7}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 4, "fret": 7}]},
+    {"type": "bar"},
+    {"type": "notes", "slots": 1, "notes": [{"string": 2, "fret": 7}], "link": "p"},
+    {"type": "notes", "slots": 1, "notes": [{"string": 2, "fret": 5}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 1, "fret": 0}]}
+  ]
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "f1",
+    "type": "staff_lines",
+    "attrs": {
+      "count": 6,
+      "ys": [
+        40,
+        64,
+        88,
+        112,
+        136,
+        160
+      ],
+      "x0": 40,
+      "x1": 376,
+      "gap": 24
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f2",
+    "type": "vline",
+    "attrs": {
+      "x": 40,
+      "y0": 40,
+      "y1": 160
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f3",
+    "type": "vline",
+    "attrs": {
+      "x": 208,
+      "y0": 40,
+      "y1": 160
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f4",
+    "type": "vline",
+    "attrs": {
+      "x": 376,
+      "y0": 40,
+      "y1": 160
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f5",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "10",
+      "string": 2,
+      "x": 68.0,
+      "y": 64.0,
+      "box": [
+        57,
+        56,
+        22,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "10",
+          "score": 1.0
+        }
+      ],
+      "parts": [
+        {
+          "value": "1",
+          "box": [
+            57,
+            56,
+            9,
+            16
+          ],
+          "conf": 1.0
+        },
+        {
+          "value": "0",
+          "box": [
+            68,
+            56,
+            11,
+            16
+          ],
+          "conf": 1.0
+        }
+      ]
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f6",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "12",
+      "string": 1,
+      "x": 124.5,
+      "y": 40.0,
+      "box": [
+        114,
+        32,
+        21,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "12",
+          "score": 1.0
+        }
+      ],
+      "parts": [
+        {
+          "value": "1",
+          "box": [
+            114,
+            32,
+            9,
+            16
+          ],
+          "conf": 1.0
+        },
+        {
+          "value": "2",
+          "box": [
+            126,
+            32,
+            9,
+            16
+          ],
+          "conf": 1.0
+        }
+      ]
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f7",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "15",
+      "string": 3,
+      "x": 180.5,
+      "y": 88.0,
+      "box": [
+        170,
+        80,
+        21,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "15",
+          "score": 1.0
+        }
+      ],
+      "parts": [
+        {
+          "value": "1",
+          "box": [
+            170,
+            80,
+            9,
+            16
+          ],
+          "conf": 1.0
+        },
+        {
+          "value": "5",
+          "box": [
+            182,
+            80,
+            9,
+            16
+          ],
+          "conf": 1.0
+        }
+      ]
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f8",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "22",
+      "string": 1,
+      "x": 236.0,
+      "y": 40.0,
+      "box": [
+        225,
+        32,
+        22,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "22",
+          "score": 1.0
+        }
+      ],
+      "parts": [
+        {
+          "value": "2",
+          "box": [
+            225,
+            32,
+            9,
+            16
+          ],
+          "conf": 1.0
+        },
+        {
+          "value": "2",
+          "box": [
+            238,
+            32,
+            9,
+            16
+          ],
+          "conf": 1.0
+        }
+      ]
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f9",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "24",
+      "string": 1,
+      "x": 292.5,
+      "y": 40.0,
+      "box": [
+        281,
+        32,
+        23,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "24",
+          "score": 1.0
+        }
+      ],
+      "parts": [
+        {
+          "value": "2",
+          "box": [
+            281,
+            32,
+            9,
+            16
+          ],
+          "conf": 1.0
+        },
+        {
+          "value": "4",
+          "box": [
+            293,
+            32,
+            11,
+            16
+          ],
+          "conf": 1.0
+        }
+      ]
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f10",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "5",
+      "string": 2,
+      "x": 348.5,
+      "y": 64.0,
+      "box": [
+        344,
+        56,
+        9,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "5",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  }
+]

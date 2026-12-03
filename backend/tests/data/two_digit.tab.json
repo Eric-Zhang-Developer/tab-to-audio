@@ -1,0 +1,13 @@
+{
+  "name": "two_digit",
+  "lines": 6,
+  "items": [
+    {"type": "notes", "slots": 1, "notes": [{"string": 2, "fret": 10}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 1, "fret": 12}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 3, "fret": 15}]},
+    {"type": "bar"},
+    {"type": "notes", "slots": 1, "notes": [{"string": 1, "fret": 22}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 1, "fret": 24}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 2, "fret": 5}]}
+  ]
+}

@@ -1,0 +1,29 @@
+# Known limitations
+
+- **One staff per image.** If it finds more than one, it reads the first and adds a "Whole image" flag that says so.
+- **Clean printed tab only.**
+  - Glyphs are matched against templates rendered from one font, DejaVu Sans Mono. Every test image is drawn in that same font.
+  - Other fonts, handwriting, blur and low resolution lower the match confidence. Reads below 0.60 are shown as unsure. A clean image rotated by up to 15° still reads without flags.
+  - A flag is not a guarantee in either direction. On the synthetic bad photo, 3 reads are flagged: two of them are right and one is wrong. A fourth read is wrong and is not flagged, because its confidence (0.61) sits just above the line.
+  - When blur makes the two digits of a number touch, they can be read as one digit. There is no step that splits them.
+- **Measured accuracy comes from generated images only.** No real phone photo has been tested. The "bad photo" sample is a synthetically degraded copy of a generated tab: scaled, rotated, blurred, shaded, noisy and saved as a low-quality JPEG. `python -m tabaudio.evaluate` measures it and writes the table to `evidence/results.md`.
+- **Rotation is corrected; perspective is not.** It corrects tilts of 0.2° to 15°. Photos taken at an angle stay distorted.
+- **Rhythm comes from spacing alone.**
+  - The most common gap between columns is taken to be an eighth note, and wider gaps become held notes.
+  - Tabs that are not spaced in proportion to time are read with the wrong rhythm.
+  - A tab with a single column has no spacing to measure, so its unit is assumed.
+- **Standard tuning only.** It handles guitar (6 lines), 4-string bass and 5-string bass. There is no capo and no alternate tuning.
+- **Hammer-ons, pull-offs and slides play as a softer second note,** not as a true slur or glide.
+- **Repeats (`x2`) are not read.** Rule R10, from the Milestone 2 design, was not built.
+- **The sound is a synthesised plucked string, not a recorded instrument.** Playback and the WAV download come from the same string model, so they sound the same. MP3 is not offered.
+- **Only these symbols are recognised:** fret numbers 0–24, `h`, `p`, `/`, `\` and bar lines. Bends, vibrato, mutes, harmonics and rhythm notation are not recognised.
+- **A misread number is guessed from its neighbours only when the case is close.**
+  - If the top two candidates are close, the system picks the one nearer the surrounding frets.
+  - Otherwise it keeps the best match and flags it.
+  - A number above 24 is assumed to be two digits read as one.
+- **A correction changes a fret only.**
+  - It cannot add a note the read missed, delete a false one, move a note to another string, or change a technique or a duration.
+  - A note made by splitting a misread number (rule R11) cannot be corrected.
+  - Corrections are not saved. Loading the image again starts from the system's own read.
+  - The accuracy that `python -m tabaudio.evaluate` reports is measured before any correction.
+- **No PDF input.** Only PNG and JPG files up to 10 MB are accepted.

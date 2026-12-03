@@ -1,0 +1,13 @@
+{
+  "name": "slides",
+  "lines": 6,
+  "items": [
+    {"type": "notes", "slots": 1, "notes": [{"string": 4, "fret": 5}], "link": "/"},
+    {"type": "notes", "slots": 1, "notes": [{"string": 4, "fret": 7}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 3, "fret": 7}]},
+    {"type": "bar"},
+    {"type": "notes", "slots": 1, "notes": [{"string": 5, "fret": 7}], "link": "\\"},
+    {"type": "notes", "slots": 1, "notes": [{"string": 5, "fret": 5}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 6, "fret": 0}]}
+  ]
+}

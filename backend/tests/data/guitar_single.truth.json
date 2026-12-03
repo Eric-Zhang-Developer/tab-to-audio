@@ -1,0 +1,131 @@
+{
+  "name": "guitar_single",
+  "instrument": {
+    "name": "guitar",
+    "label": "Guitar",
+    "tuning": [
+      64,
+      59,
+      55,
+      50,
+      45,
+      40
+    ],
+    "strings": 6
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 68,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 0,
+          "midi": 40
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 0.5,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 124,
+      "notes": [
+        {
+          "string": 5,
+          "fret": 2,
+          "midi": 47
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 1.0,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 180,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 2,
+          "midi": 52
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 1.5,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 236,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 1,
+          "midi": 56
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 2.0,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 292,
+      "notes": [
+        {
+          "string": 2,
+          "fret": 0,
+          "midi": 59
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 2.5,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 348,
+      "notes": [
+        {
+          "string": 1,
+          "fret": 0,
+          "midi": 64
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 3.0,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 404,
+      "notes": [
+        {
+          "string": 1,
+          "fret": 3,
+          "midi": 67
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 3.5,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 460,
+      "notes": [
+        {
+          "string": 6,
+          "fret": 3,
+          "midi": 43
+        }
+      ],
+      "technique": null
+    }
+  ],
+  "total_beats": 4.0
+}

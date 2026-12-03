@@ -1,0 +1,14 @@
+{
+  "name": "holds",
+  "lines": 6,
+  "items": [
+    {"type": "notes", "slots": 1, "notes": [{"string": 6, "fret": 0}]},
+    {"type": "notes", "slots": 2, "notes": [{"string": 5, "fret": 2}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 4, "fret": 2}]},
+    {"type": "notes", "slots": 4, "notes": [{"string": 3, "fret": 1}]},
+    {"type": "bar"},
+    {"type": "notes", "slots": 1, "notes": [{"string": 2, "fret": 0}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 1, "fret": 0}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 1, "fret": 3}]}
+  ]
+}

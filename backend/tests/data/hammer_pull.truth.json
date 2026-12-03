@@ -1,0 +1,123 @@
+{
+  "name": "hammer_pull",
+  "instrument": {
+    "name": "guitar",
+    "label": "Guitar",
+    "tuning": [
+      64,
+      59,
+      55,
+      50,
+      45,
+      40
+    ],
+    "strings": 6
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 68,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 5,
+          "midi": 60
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 0.5,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 124,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 7,
+          "midi": 62
+        }
+      ],
+      "technique": {
+        "kind": "hammer_on",
+        "from": {
+          "string": 3,
+          "fret": 5
+        },
+        "to": {
+          "string": 3,
+          "fret": 7
+        }
+      }
+    },
+    {
+      "t": 1.0,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 180,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 7,
+          "midi": 57
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 1.5,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 236,
+      "notes": [
+        {
+          "string": 2,
+          "fret": 7,
+          "midi": 66
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 2.0,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 292,
+      "notes": [
+        {
+          "string": 2,
+          "fret": 5,
+          "midi": 64
+        }
+      ],
+      "technique": {
+        "kind": "pull_off",
+        "from": {
+          "string": 2,
+          "fret": 7
+        },
+        "to": {
+          "string": 2,
+          "fret": 5
+        }
+      }
+    },
+    {
+      "t": 2.5,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 348,
+      "notes": [
+        {
+          "string": 1,
+          "fret": 0,
+          "midi": 64
+        }
+      ],
+      "technique": null
+    }
+  ],
+  "total_beats": 3.0
+}

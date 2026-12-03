@@ -1,0 +1,17 @@
+{
+  "name": "guitar_riff",
+  "lines": 6,
+  "items": [
+    {"type": "notes", "slots": 1, "notes": [{"string": 5, "fret": 0}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 5, "fret": 3}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 4, "fret": 2}]},
+    {"type": "notes", "slots": 2, "notes": [{"string": 4, "fret": 0}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 3, "fret": 2}], "link": "h"},
+    {"type": "notes", "slots": 1, "notes": [{"string": 3, "fret": 4}]},
+    {"type": "bar"},
+    {"type": "notes", "slots": 2, "notes": [{"string": 1, "fret": 0}, {"string": 2, "fret": 1}, {"string": 3, "fret": 0}, {"string": 4, "fret": 2}, {"string": 5, "fret": 3}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 2, "fret": 12}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 1, "fret": 10}]},
+    {"type": "notes", "slots": 1, "notes": [{"string": 1, "fret": 7}]}
+  ]
+}

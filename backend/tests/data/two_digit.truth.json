@@ -1,0 +1,103 @@
+{
+  "name": "two_digit",
+  "instrument": {
+    "name": "guitar",
+    "label": "Guitar",
+    "tuning": [
+      64,
+      59,
+      55,
+      50,
+      45,
+      40
+    ],
+    "strings": 6
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 68,
+      "notes": [
+        {
+          "string": 2,
+          "fret": 10,
+          "midi": 69
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 0.5,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 124,
+      "notes": [
+        {
+          "string": 1,
+          "fret": 12,
+          "midi": 76
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 1.0,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 180,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 15,
+          "midi": 70
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 1.5,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 236,
+      "notes": [
+        {
+          "string": 1,
+          "fret": 22,
+          "midi": 86
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 2.0,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 292,
+      "notes": [
+        {
+          "string": 1,
+          "fret": 24,
+          "midi": 88
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 2.5,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 348,
+      "notes": [
+        {
+          "string": 2,
+          "fret": 5,
+          "midi": 64
+        }
+      ],
+      "technique": null
+    }
+  ],
+  "total_beats": 3.0
+}

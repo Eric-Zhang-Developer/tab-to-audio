@@ -1,0 +1,13 @@
+# Python
+backend/.venv/
+__pycache__/
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Written by `python -m tabaudio.evaluate`
+evidence/
+
+.DS_Store

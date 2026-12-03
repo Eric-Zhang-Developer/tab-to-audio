@@ -1,0 +1,179 @@
+{
+  "name": "bad_photo",
+  "instrument": {
+    "name": "guitar",
+    "label": "Guitar",
+    "tuning": [
+      64,
+      59,
+      55,
+      50,
+      45,
+      40
+    ],
+    "strings": 6
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "dur": 0.5,
+      "measure": 1,
+      "notes": [
+        {
+          "string": 5,
+          "fret": 0,
+          "midi": 45
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 0.5,
+      "dur": 0.5,
+      "measure": 1,
+      "notes": [
+        {
+          "string": 5,
+          "fret": 3,
+          "midi": 48
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 1.0,
+      "dur": 0.5,
+      "measure": 1,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 2,
+          "midi": 52
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 1.5,
+      "dur": 1.0,
+      "measure": 1,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 0,
+          "midi": 50
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 2.5,
+      "dur": 0.5,
+      "measure": 1,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 2,
+          "midi": 57
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 3.0,
+      "dur": 0.5,
+      "measure": 1,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 4,
+          "midi": 59
+        }
+      ],
+      "technique": {
+        "kind": "hammer_on",
+        "from": {
+          "string": 3,
+          "fret": 2
+        },
+        "to": {
+          "string": 3,
+          "fret": 4
+        }
+      }
+    },
+    {
+      "t": 3.5,
+      "dur": 1.0,
+      "measure": 2,
+      "notes": [
+        {
+          "string": 1,
+          "fret": 0,
+          "midi": 64
+        },
+        {
+          "string": 2,
+          "fret": 1,
+          "midi": 60
+        },
+        {
+          "string": 3,
+          "fret": 0,
+          "midi": 55
+        },
+        {
+          "string": 4,
+          "fret": 2,
+          "midi": 52
+        },
+        {
+          "string": 5,
+          "fret": 3,
+          "midi": 48
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 4.5,
+      "dur": 0.5,
+      "measure": 2,
+      "notes": [
+        {
+          "string": 2,
+          "fret": 12,
+          "midi": 71
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 5.0,
+      "dur": 0.5,
+      "measure": 2,
+      "notes": [
+        {
+          "string": 1,
+          "fret": 10,
+          "midi": 74
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 5.5,
+      "dur": 0.5,
+      "measure": 2,
+      "notes": [
+        {
+          "string": 1,
+          "fret": 7,
+          "midi": 71
+        }
+      ],
+      "technique": null
+    }
+  ],
+  "total_beats": 6.0
+}

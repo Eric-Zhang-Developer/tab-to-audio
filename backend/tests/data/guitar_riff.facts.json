@@ -1,0 +1,502 @@
+[
+  {
+    "id": "f1",
+    "type": "staff_lines",
+    "attrs": {
+      "count": 6,
+      "ys": [
+        40,
+        64,
+        88,
+        112,
+        136,
+        160
+      ],
+      "x0": 40,
+      "x1": 712,
+      "gap": 24
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f2",
+    "type": "vline",
+    "attrs": {
+      "x": 40,
+      "y0": 40,
+      "y1": 160
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f3",
+    "type": "vline",
+    "attrs": {
+      "x": 432,
+      "y0": 40,
+      "y1": 160
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f4",
+    "type": "vline",
+    "attrs": {
+      "x": 712,
+      "y0": 40,
+      "y1": 160
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f5",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "0",
+      "string": 5,
+      "x": 68.5,
+      "y": 136.0,
+      "box": [
+        63,
+        128,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "0",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f6",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "3",
+      "string": 5,
+      "x": 124.5,
+      "y": 136.0,
+      "box": [
+        119,
+        128,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "3",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f7",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "2",
+      "string": 4,
+      "x": 180.5,
+      "y": 112.0,
+      "box": [
+        176,
+        104,
+        9,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "2",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f8",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "0",
+      "string": 4,
+      "x": 236.5,
+      "y": 112.0,
+      "box": [
+        231,
+        104,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "0",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f9",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "2",
+      "string": 3,
+      "x": 348.5,
+      "y": 88.0,
+      "box": [
+        344,
+        80,
+        9,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "2",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f10",
+    "type": "glyph",
+    "attrs": {
+      "kind": "symbol",
+      "value": "h",
+      "string": 3,
+      "x": 376.5,
+      "y": 88.5,
+      "box": [
+        372,
+        80,
+        9,
+        17
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "h",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f11",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "4",
+      "string": 3,
+      "x": 404.5,
+      "y": 88.0,
+      "box": [
+        399,
+        80,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "4",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f12",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "0",
+      "string": 1,
+      "x": 460.5,
+      "y": 40.0,
+      "box": [
+        455,
+        32,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "0",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f13",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "1",
+      "string": 2,
+      "x": 460.5,
+      "y": 64.0,
+      "box": [
+        456,
+        56,
+        9,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "1",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f14",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "0",
+      "string": 3,
+      "x": 460.5,
+      "y": 88.0,
+      "box": [
+        455,
+        80,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "0",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f15",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "2",
+      "string": 4,
+      "x": 460.5,
+      "y": 112.0,
+      "box": [
+        456,
+        104,
+        9,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "2",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f16",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "3",
+      "string": 5,
+      "x": 460.5,
+      "y": 136.0,
+      "box": [
+        455,
+        128,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "3",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f17",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "12",
+      "string": 2,
+      "x": 572.5,
+      "y": 64.0,
+      "box": [
+        562,
+        56,
+        21,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "12",
+          "score": 1.0
+        }
+      ],
+      "parts": [
+        {
+          "value": "1",
+          "box": [
+            562,
+            56,
+            9,
+            16
+          ],
+          "conf": 1.0
+        },
+        {
+          "value": "2",
+          "box": [
+            574,
+            56,
+            9,
+            16
+          ],
+          "conf": 1.0
+        }
+      ]
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f18",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "10",
+      "string": 1,
+      "x": 628.0,
+      "y": 40.0,
+      "box": [
+        617,
+        32,
+        22,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "10",
+          "score": 1.0
+        }
+      ],
+      "parts": [
+        {
+          "value": "1",
+          "box": [
+            617,
+            32,
+            9,
+            16
+          ],
+          "conf": 1.0
+        },
+        {
+          "value": "0",
+          "box": [
+            628,
+            32,
+            11,
+            16
+          ],
+          "conf": 1.0
+        }
+      ]
+    },
+    "origin": "vision",
+    "derived_from": []
+  },
+  {
+    "id": "f19",
+    "type": "glyph",
+    "attrs": {
+      "kind": "number",
+      "value": "7",
+      "string": 1,
+      "x": 684.5,
+      "y": 40.0,
+      "box": [
+        679,
+        32,
+        11,
+        16
+      ],
+      "conf": 1.0,
+      "candidates": [
+        {
+          "value": "7",
+          "score": 1.0
+        }
+      ],
+      "parts": []
+    },
+    "origin": "vision",
+    "derived_from": []
+  }
+]

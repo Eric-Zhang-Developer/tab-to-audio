@@ -1,0 +1,125 @@
+{
+  "name": "bass_line",
+  "instrument": {
+    "name": "bass",
+    "label": "Bass",
+    "tuning": [
+      43,
+      38,
+      33,
+      28
+    ],
+    "strings": 4
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 68,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 0,
+          "midi": 28
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 0.5,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 124,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 0,
+          "midi": 28
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 1.0,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 180,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 3,
+          "midi": 31
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 1.5,
+      "dur": 0.5,
+      "measure": 1,
+      "x": 236,
+      "notes": [
+        {
+          "string": 4,
+          "fret": 5,
+          "midi": 33
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 2.0,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 292,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 0,
+          "midi": 33
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 2.5,
+      "dur": 0.5,
+      "measure": 2,
+      "x": 348,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 3,
+          "midi": 36
+        }
+      ],
+      "technique": null
+    },
+    {
+      "t": 3.0,
+      "dur": 1.0,
+      "measure": 2,
+      "x": 404,
+      "notes": [
+        {
+          "string": 3,
+          "fret": 5,
+          "midi": 38
+        }
+      ],
+      "technique": {
+        "kind": "slide_up",
+        "from": {
+          "string": 3,
+          "fret": 3
+        },
+        "to": {
+          "string": 3,
+          "fret": 5
+        }
+      }
+    }
+  ],
+  "total_beats": 4.0
+}
